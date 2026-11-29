@@ -255,7 +255,7 @@ export const projects: Project[] = [
     headline: 'Do sensor ao celular do morador. Avisos de enchente com antecedência.',
     description:
       'Um sistema de alerta de enchentes com APIs em FastAPI e .NET, previsão de chuva intensa com dados reais do INMET e um aplicativo mobile com farol de risco. Projeto em equipe da Global Solution da FIAP.',
-    repository: 'https://github.com/duduescudero/alerta-enchente-api',
+    repository: 'https://github.com/duduescudero/alerta-enchente',
     captureNote: 'CAPTURA REAL · REGIÕES E LEITURAS SIMULADAS',
     stack: [
       'Python / FastAPI',
@@ -370,7 +370,7 @@ export const projects: Project[] = [
         caption: 'Contrato REST documentado automaticamente pelo FastAPI.',
       },
     ],
-    docs: 'https://github.com/duduescudero/alerta-enchente-api#arquitetura',
+    docs: 'https://github.com/duduescudero/alerta-enchente/tree/main/api-python#arquitetura',
   },
   {
     slug: 'orbita-verde',
