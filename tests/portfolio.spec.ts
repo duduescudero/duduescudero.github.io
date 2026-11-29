@@ -160,9 +160,7 @@ test('links internos, recursos de busca e página 404 estão conectados', async 
   );
   expect((await request.get('/robots.txt')).ok()).toBe(true);
   expect((await request.get('/social-card.png')).ok()).toBe(true);
-  const resume = await request.get('/CV_Eduardo_Pires_Escudero.pdf');
-  expect(resume.ok()).toBe(true);
-  expect(resume.headers()['content-type']).toContain('pdf');
+  expect((await request.get('/CV_Eduardo_Pires_Escudero.pdf')).status()).toBe(404);
   await page.goto('/404.html');
   await expect(page.getByRole('heading', { level: 1 })).toContainText(
     'Essa ideia',
