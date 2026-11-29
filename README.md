@@ -41,7 +41,6 @@ Astro com TypeScript, CSS responsivo e fontes Manrope e Space Grotesk hospedadas
 - `src/styles/global.css`: identidade visual, componentes e ajustes responsivos.
 - `src/scripts/motion.ts` e `src/styles/motion.css`: efeitos opcionais, pausa e interação com o ponteiro.
 - `public/images/`: capturas de Fluxo OS, Meu Onze, OrbitaVerde, AlertaEnchente e PokeIdle Manager, copiadas dos repositórios sem alterar os arquivos de origem. As do AlertaEnchente ainda estão em PNG; `npm run assets:prepare` gera as versões WebP.
-- `public/CV_Eduardo_Pires_Escudero.pdf`: currículo público, sem telefone.
 - `.local/`: evidências da revisão, ignoradas pelo Git.
 
 ## Testes
